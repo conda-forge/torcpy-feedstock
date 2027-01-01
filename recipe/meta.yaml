@@ -19,6 +19,7 @@ requirements:
   host:
     - pip
     - python {{ python_min }}
+    - setuptools >=64
   run:
     - python >={{ python_min }}
     - mpi4py
@@ -32,13 +33,12 @@ test:
     - torcpy
 
 about:
-  home: http://github.com/ibm/torc_py/
-  license: Eclipse Public v1.0
-  license_family: OTHER
+  home: https://github.com/CEID-HPCLAB/torc_py
+  license: EPL-1.0
   license_file: LICENSE
   summary: TORC Tasking library
-  doc_url: https://github.com/IBM/torc_py
-  dev_url: htpps://github.com/IBM/torc_py
+  doc_url: https://github.com/CEID-HPCLAB/torc_py
+  dev_url: https://github.com/CEID-HPCLAB/torc_py
 
 extra:
   recipe-maintainers:
